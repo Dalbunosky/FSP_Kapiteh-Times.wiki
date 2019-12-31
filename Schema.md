@@ -17,4 +17,3 @@
 | `datetime`      | created_at | null: false |
 | `datetime`      | updated_at | null: false |
 | `index`      | host_id | null: false |
-| `index`      | attendee_id |  |

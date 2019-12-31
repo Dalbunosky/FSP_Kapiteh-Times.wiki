@@ -14,6 +14,9 @@
 | `string`      | host | null: false |
 | `string`      | attendee |  |
 | `integer`      | capacity | null: false |
+| `index`      | host_id | null: false |
+
+
+I feel like I don't need this
 | `datetime`      | created_at | null: false |
 | `datetime`      | updated_at | null: false |
-| `index`      | host_id | null: false |

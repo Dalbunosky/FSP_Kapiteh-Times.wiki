@@ -4,6 +4,7 @@
 | `string`      | name | null: false |
 | `string`      | password_digest | null: false |
 | `string`      | session_token |  |
+| `index`      | id |  |
 
 
 | MeetUp       |            |   |

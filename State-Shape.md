@@ -1,4 +1,4 @@
-{
+```{
     meetups : {
         byId : {
             "meetup1" : {

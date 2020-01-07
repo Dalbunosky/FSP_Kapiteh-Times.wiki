@@ -1,8 +1,14 @@
 | User       |            |   |
 | ------------- |:-------------:| -----:|
 | `string`      | email | null: false |
-| `string`      | name | null: false |
+| `string`      | nickname | null: false |
+| `string`      | first_name | |
+| `string`      | last_name | |
+| `string`      | home_city | null: false |
+| `string`      | email_subscription | null: false |
 | `string`      | password_digest | null: false |
+|`integer`|phone| |
+|`string`| admin| |
 | `string`      | session_token |  |
 | `index`      | id |  |
 
@@ -16,8 +22,3 @@
 | `string`      | attendee |  |
 | `integer`      | capacity | null: false |
 | `index`      | host_id | null: false |
-
-
-I feel like I don't need this
-| `datetime`      | created_at | null: false |
-| `datetime`      | updated_at | null: false |

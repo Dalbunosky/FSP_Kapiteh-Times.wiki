@@ -23,7 +23,7 @@
 | `integer`      | capacity | null: false |
 | `index`      | host_id | null: false |
 
-(Later on)
+### Later on
 | Review       |            |   |
 | ------------- |:-------------:| -----:|
 | `index`      | id | null: false |

@@ -22,3 +22,11 @@
 | `string`      | attendee |  |
 | `integer`      | capacity | null: false |
 | `index`      | host_id | null: false |
+
+(Later on)
+| Review       |            |   |
+| ------------- |:-------------:| -----:|
+| `index`      | id | null: false |
+| `datetime`      | time | null: false |
+| `string`      | body | null: false |
+| `index`      | host_id | null: false |

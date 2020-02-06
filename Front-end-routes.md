@@ -10,7 +10,14 @@ Our components are organized as follows:
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
-   *  Splash
+   *  Landing
+      * Intro P
+      * Process section
+      * Reason section
+      * Second Grab
+      * Review Session
+      * 2nd reason?
+      * Final grab?
 * /login
    * SessionForm
 * /signup

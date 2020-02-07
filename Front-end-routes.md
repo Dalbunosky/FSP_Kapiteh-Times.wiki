@@ -44,7 +44,27 @@ The following routes, defined in App, will render components between NavBar and 
          * event link
 * /meetups/:id
    * Individual event
-
+      * Event details
+         * date
+         * time
+         * location
+         * city
+         * link
+         * seats available
+      * Host details
+         * picture
+         * facebook
+         * my story
+      * Your info
+         * Name
+         * email
+         * phone number
+      * Sign Up button / Cancel button
+      * Return to events button
+* /oops
+   * 404 page
+      * link Home
+      * email
 
 ### Logged out only
 * /login
@@ -64,16 +84,44 @@ The following routes, defined in App, will render components between NavBar and 
       * Current City
       * Button: Sign Up
       * Button: Sign In
-* /feed
-   * ChirpIndex
-      * ChirpIndexItem
-* /users/:userId
-   * ProfileComponent
-   * ChirpIndex
-      * ChirpIndexItem
-* /chirps/new
-   * ChirpForm
-* /chirps/:chirpId
-   * ChirpShow
-* /chirps/:chirpId/edit
-   * ChirpForm
+
+### Logged in only
+* /profile
+   * Sidebar
+      * Future MeetUps
+      * History
+      * Account details
+      * Sign up for MeetUps
+   * Main body
+      * Future MeetUps
+      * Sign up for MeetUps if empty
+* /profile/history
+   * Sidebar
+      * Future MeetUps
+      * History
+      * Account details
+      * Sign up for MeetUps
+   * Main body
+      * Previous attended MeetUps
+      * Sign up for MeetUps if empty
+* /users/edit
+   * Sidebar
+      * Future MeetUps
+      * History
+      * Account details
+      * Sign up for MeetUps
+      * Apply to be host?
+   * Main body
+      * "Edit Account"
+      * Personal Information
+         * Nickname
+         * First name
+         * Last name
+         * Email
+         * Phone number
+         * Home City
+      * Passcode
+         * 2x current password
+         * 2x new password
+      * unsub email
+      * cancel account

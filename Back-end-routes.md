@@ -8,8 +8,10 @@
 
 ### users
 
-* GET /api/users - returns the user information of displayed chirps and for the User Search feature
+* GET /api/users - returns the user/host information
 * POST /api/users - sign up
+* PATCH /api/users - edit account details
+* DELETE /api/users - cancel account
 
 ### session
 
@@ -18,14 +20,15 @@
 
 ### Meetups
 
-* GET /api/chirps - returns relevant chirps (filtered by data/params)
-* GET /api/chirps/:id - returns chirp
-* POST /api/chirps - creates a chirp
-* PATCH /api/chirps/:id - edit a chirp
-* DELETE /api/chirps/:id - remove a chirp
+* GET /api/meetups - returns all meetups
+* GET /api/meetups/:id - returns specific meetup
+* POST /api/meetups - creates a meetup
+* PATCH /api/meetups/:id - edits meetup, could be attendees or location
+* DELETE /api/meetups/:id - remove meetup
 
+
+## Future
 ### reviews
 
-* POST /api/chirps/:chirp_id/likes - like a chirp
-* DELETE /api/chirps/:chirp_id/likes - unlike a chirp
+* POST /api/reviews - creates review
 

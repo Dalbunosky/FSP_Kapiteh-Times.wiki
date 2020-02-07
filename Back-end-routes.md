@@ -16,7 +16,7 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-### chirps
+### Meetups
 
 * GET /api/chirps - returns relevant chirps (filtered by data/params)
 * GET /api/chirps/:id - returns chirp
@@ -24,7 +24,7 @@
 * PATCH /api/chirps/:id - edit a chirp
 * DELETE /api/chirps/:id - remove a chirp
 
-### likes
+### reviews
 
 * POST /api/chirps/:chirp_id/likes - like a chirp
 * DELETE /api/chirps/:chirp_id/likes - unlike a chirp

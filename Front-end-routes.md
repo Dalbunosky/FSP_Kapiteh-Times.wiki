@@ -125,3 +125,29 @@ The following routes, defined in App, will render components between NavBar and 
          * 2x new password
       * unsub email
       * cancel account
+
+### Hosts only
+* /meetup/new
+   * Sidebar
+      * Host mandate
+   * Main body
+      * Event details
+         * date
+         * time
+         * location
+         * city
+         * link
+         * seats available
+         * create meeting
+* /meetup/edit
+   * Sidebar
+      * Host mandate
+   * Main body
+      * Event details
+         * date
+         * time
+         * location
+         * city
+         * link
+         * seats available
+         * update meeting

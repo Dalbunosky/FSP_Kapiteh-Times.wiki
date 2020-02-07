@@ -4,8 +4,22 @@ Our components are organized as follows:
 * Root
    * App
       * NavBar
+         * Meetups
+         * Hosting
+         * About
+         * (Logged In) Username
+         * (Logged In) Sign Out
+         * (Logged Out) Sign In
+         * (Logged Out) Sign Up
       * (main component goes here)
       * Footer
+         * About
+         * Hosting
+         * Meetups
+         * (LinkedIn)
+         * (Github)
+         * Terms
+         * Privacy statement
 
 The following routes, defined in App, will render components between NavBar and Footer.
 

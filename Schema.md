@@ -5,7 +5,7 @@
 | `string`      | first_name | |
 | `string`      | last_name | |
 | `string`      | home_city | null: false |
-| `string`      | email_subscription | null: false |
+| `boolean`      | email_subscription | null: false |
 | `string`      | password_digest | null: false |
 |`integer`|phone| |
 |`string`| admin| |

@@ -16,7 +16,8 @@
 | MeetUp       |            |   |
 | ------------- |:-------------:| -----:|
 | `index`      | id | null: false |
-| `datetime`      | time | null: false |
+| `date`      | time | null: false |
+| `time`      | time | null: false |
 | `string`      | location | null: false |
 | `string`      | host | null: false |
 | `string`      | attendee |  |

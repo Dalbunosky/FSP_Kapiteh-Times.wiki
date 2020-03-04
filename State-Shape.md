@@ -1,4 +1,5 @@
 ```{
+entities : {
     meetups : {
         byId : {
             "meetup1" : {
@@ -25,25 +26,28 @@
             "user101" : {
                 id : user101,
                 email : "User-1@heroku.com",
-                name : "User 1",
-                password_digest : "hgfbb546trwedhtgfvbgfvdc867543retg",
-                session_token : "34567yrtfdFGHNGYTREfdvgtr564TRSDAdft5",
+                nickname : "User 1",
             },
             "102" : {
                 id : user102,
                 email : "User-2@heroku.com",
-                name : "User 2",
-                password_digest : "hgfbb546trwedhtgfvbgfvdc867543retg",
-                session_token : "34567yrtfdFGHNGYTREfdvgtr564TRSDAdft5",
+                nickname : "User 2",
             },
             "103" : {
                 id : user103,
                 email : "User-3@heroku.com",
-                name : "User 3",
-                password_digest : "hgfbb546trwedhtgfvbgfvdc867543retg",
-                session_token : "34567yrtfdFGHNGYTREfdvgtr564TRSDAdft5",
+                nickname : "User 3",
             }
         },
         allIds : ["user101", "user102", "user103"]
     }
+},
+session : {
+    current_user : "user101",
+    session_token : "34567yrtfdFGHNGYTREfdvgtr564TRSDAdft5"
+},
+errors : {
+    xxx : "",
+    xxx : "",
+}
 }
